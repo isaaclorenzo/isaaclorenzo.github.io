@@ -148,6 +148,23 @@
       "youtube": "JmmSd6xWtU4"
     },
     {
+      "id": "senal-de-stop-abadonada",
+      "section": "3d",
+      "title": "Señal de STOP abadonada",
+      "description": "La lleve a cabo con el fin de probar las capacidades de EVEE, el motor de render de Blender, no todo fue resultado puto del motor, para lograr los rayos de luz puse en practica mis conocimientos con el compositor de blender, y tambien luces volumetricas para darle mas entonacion al render,",
+      "year": "2026",
+      "category": "Render, Naturaleza",
+      "tools": "Blender",
+      "tags": [
+        "#Modelado #Renderizado #Iluminacion #Composicion"
+      ],
+      "image": {
+        "src": "assets/projects/senal-de-stop-abadonada-mxo6vnu8.webp",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
       "id": "on-air-studio",
       "section": "3d",
       "title": "ON AIR Studio",
@@ -179,23 +196,6 @@
       ],
       "image": {
         "src": "assets/projects/show-hour-mwvlqp8o.webp",
-        "width": 1920,
-        "height": 1080
-      }
-    },
-    {
-      "id": "senal-de-stop-abadonada",
-      "section": "3d",
-      "title": "Señal de STOP abadonada",
-      "description": "La lleve a cabo con el fin de probar las capacidades de EVEE, el motor de render de Blender, no todo fue resultado puto del motor, para lograr los rayos de luz puse en practica mis conocimientos con el compositor de blender, y tambien luces volumetricas para darle mas entonacion al render,",
-      "year": "2026",
-      "category": "Render, Naturaleza",
-      "tools": "Blender",
-      "tags": [
-        "#Modelado #Renderizado #Iluminacion #Composicion"
-      ],
-      "image": {
-        "src": "assets/projects/senal-de-stop-abadonada-mxo6vnu8.webp",
         "width": 1920,
         "height": 1080
       }
